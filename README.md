@@ -94,7 +94,3 @@ This tool is intended for **personal use and manual extraction only**.
 - Do not extract or redistribute content you do not have rights to
 
 You are responsible for how you use this tool.
-
-## Why this exists
-
-Because copying RP logs manually is inefficient and annoying and CharacterAI doesn't offer it as a feature.
